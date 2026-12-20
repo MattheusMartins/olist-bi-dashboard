@@ -1,0 +1,219 @@
+@font-face{font-family:InterLocal;src:url(lib/inter.woff2) format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+:root{--ink:#152a44;--sub:#586e86;--line:#e0e7ef;--bg:#f4f6fa;--box:#fff;--wash:#f1f5fa;--tint:#eaf1ff;--blue:#265fd7;--teal:#087f77;--aqua:#e4f6f1;--mint:#10a591;--violet:#795ad5;--warning:#ac570e;--amber:#df8b39;--warm:#fff1e3;--shadow:0 2px 4px #16294404}
+:root[data-tema=escuro]{--ink:#e8effb;--sub:#b0bfd6;--line:#314259;--bg:#0d1726;--box:#162438;--wash:#1f324b;--tint:#253c61;--blue:#84aeff;--teal:#69ddc2;--aqua:#123f40;--mint:#43c5b0;--violet:#ae9af9;--warning:#ffd1a5;--amber:#f0ad68;--warm:#482f22;color-scheme:dark}
+body{margin:0!important;background:var(--bg)!important}body:has(#olist-app)>.container-fluid{padding:0!important;margin:0!important}
+#olist-app{color:var(--ink);font:14px/1.5 InterLocal,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em;--rail:238px;text-align:left}
+#olist-app *,#olist-app *:after,#olist-app *:before{box-sizing:border-box}
+#olist-app h1,#olist-app h2,#olist-app h3,#olist-app p{color:inherit;font-family:inherit;margin:0;padding:0}
+#olist-app [hidden]{display:none!important}
+#olist-app button,#olist-app input,#olist-app select{font:inherit;color:inherit;letter-spacing:inherit}
+#olist-app button{background:none;padding:0;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;line-height:1.4;transition:background .14s,color .14s}
+#olist-app button:disabled{opacity:.42;cursor:default}
+#olist-app :focus-visible{outline:3px solid #6495f1;outline-offset:2px}#olist-app svg{flex:none;vertical-align:middle}
+#olist-app #aguarde{min-height:96vh;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:13px}
+#aguarde progress{width:180px;accent-color:var(--blue)}
+#olist-app #rail{background:#10253f;display:flex;flex-direction:column;position:fixed;inset:0 auto 0 0;width:var(--rail);padding:0 14px 18px;z-index:1010;color:#fff;overflow-y:auto;overflow-x:hidden;transition:width .18s,transform .18s;scrollbar-width:thin;scrollbar-color:#3a5272 transparent}
+.brand-o,.o-logo,.rail-bottom .db-card,#barra,.vline,.cap,.btop,.trail,.ln,.k-top,.acoes,.limiar,.experimento,.insight,.order-nav,.pagin,.foot-chart,#cabeca,.count-o,.modal-top,.busca{display:flex;align-items:center}
+.brand-o{height:84px;gap:11px;padding-left:12px;flex:none}
+.o-logo{align-items:flex-end;justify-content:center;gap:3px;width:36px;height:36px;padding-bottom:8px;border-radius:11px;background:#2864dd;flex:none}
+.o-logo i{background:#fff;display:block;width:4px;height:9px;border-radius:1px}.o-logo i:nth-child(2){height:14px}.o-logo i:last-child{height:20px;background:#83f1d4}
+.brand-text{font-size:23px;font-weight:780;letter-spacing:-1.15px;color:white;white-space:nowrap}.brand-text span{font-weight:550;color:#a9c9ff}
+.rail-cap{font-size:10px;font-weight:700;letter-spacing:1.65px;text-transform:uppercase;color:#9ab2cc;margin:15px 13px 9px;white-space:nowrap}
+.rail-cap.sep{margin-top:28px}
+#olist-app #rail nav{display:grid;gap:5px;min-width:0}
+#olist-app #rail nav button,#olist-app .side-action{width:100%;min-height:43px;text-align:left;color:#cfdeee;font-weight:480;white-space:nowrap;border-radius:8px;justify-content:flex-start;padding:10px 12px;gap:11px;font-size:13px}
+#olist-app #rail nav button svg,#olist-app .side-action svg{color:#9db6d2}
+#olist-app #rail nav button:hover,#olist-app .side-action:hover{background:#1d3858;color:white}#olist-app #rail nav button.ativo{background:#224873;color:white;font-weight:620;box-shadow:inset 3px 0 0 #5cdcc8}#olist-app #rail nav button.ativo svg{color:#6ee7ce}
+.spacer{flex:1;min-height:36px}
+.db-card{gap:10px;border-top:1px solid #304761;margin:12px 5px 0;padding:16px 7px 0;color:#99b6d2;font-size:12px;white-space:nowrap}
+.db-card b,.db-card small{display:block}.db-card b{color:#e6f1fc;font-weight:590}.db-card small{font-size:11px;margin-top:2px}
+#olist-app .mobile-x{display:none}
+#miolo{margin-left:var(--rail);min-height:100vh;transition:margin-left .18s}
+#barra{position:sticky;top:0;background:var(--box);height:64px;border-bottom:1px solid var(--line);padding:0 clamp(16px,2.3vw,42px);gap:12px;z-index:990}
+.crumbs{font-size:13px;color:var(--sub)}.crumbs b{color:var(--ink);font-weight:560}.grow{flex:1}.vline{width:1px;height:22px;background:var(--line);margin:0 4px}
+#olist-app .ico,#olist-app .icobox,#olist-app .pagin button{width:34px;height:34px;border-radius:8px;color:var(--sub);flex:none}
+#olist-app .ico span{display:none}
+#olist-app .ico:hover,#olist-app .icobox:hover,#olist-app .pagin button:enabled:hover{color:var(--blue);background:var(--wash)}
+#olist-app .btn-o{padding:9px 13px;border-radius:8px;font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--box);color:var(--ink);white-space:nowrap;min-height:37px}
+#olist-app .btn-o:hover,#olist-app .icobox{color:var(--blue);background:var(--tint)}
+#olist-app .btn-o.forte{background:#265fd7;border-color:#265fd7;color:white}
+#olist-app .btn-o.forte:hover{background:#164abe}
+#olist-app .entire{width:100%;margin-top:18px}
+#folha{max-width:1640px;padding:24px clamp(16px,2.3vw,42px) 26px;margin:auto}
+#cabeca,.btop,.ln,.cap,.pagin,.order-nav,.experimento,.foot-chart,.modal-top{justify-content:space-between;gap:12px}
+#olist-app h1{font-size:clamp(25px,2.15vw,34px);font-weight:720;letter-spacing:-1.15px;line-height:1.22}
+#olist-app p,#olist-app .mut{font-size:12.5px;color:var(--sub);line-height:1.56;margin-top:4px}
+#olist-app #cabeca p{font-size:13px}
+#cabeca{margin-bottom:18px}
+.count-o{font-size:12px;gap:7px;background:var(--aqua);color:var(--teal);border-radius:999px;white-space:nowrap;padding:7px 12px;font-weight:620}
+.count-o span{width:6px;height:6px;background:var(--mint);border-radius:50%}
+.filterbox{display:grid;grid-template-columns:1fr 1fr 1.5fr 1.7fr 1.16fr auto;gap:10px;align-items:end}
+#olist-app label{min-width:0;display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--sub);font-weight:550;margin:0}
+#olist-app select,#olist-app input{background:var(--box);border:1px solid var(--line);height:38px;width:100%;padding:7px 10px;min-width:0;color:var(--ink);font-size:13px;border-radius:8px;font-weight:490}
+#olist-app select{cursor:pointer;text-overflow:ellipsis}
+.trail{gap:8px;flex-wrap:wrap;min-height:52px;font-size:12px;color:var(--sub);padding:9px 0}
+#olist-app .back{border-right:1px solid var(--line);padding-right:12px;margin-right:3px;font-weight:550}
+#olist-app .chip{font-size:11.5px;border-radius:6px;background:var(--tint);color:var(--blue);padding:5px 8px;gap:5px}
+#olist-app .chip b{font-weight:640}
+#olist-app .reset{margin-left:auto;color:var(--blue);font-weight:560}
+#conteudo{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.kpis,.pair-o,.txt-resumo,.sim-form,.extra-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pair-o,.sim-form,.extra-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pair-o.large{grid-template-columns:minmax(0,1.53fr) minmax(0,1fr)}
+#olist-app .kpi,#olist-app .panel{min-width:0;border-radius:13px;border:1px solid var(--line);background:var(--box);padding:19px 20px;box-shadow:var(--shadow);margin:0}
+#olist-app .kpi{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:0;text-align:left;position:relative;padding:16px 17px}
+#olist-app .kpi:hover{border-color:var(--blue);box-shadow:0 4px 15px #245abd0d}
+.k-top{width:100%;gap:9px;color:var(--sub);font-size:12.5px;font-weight:560}.k-top>svg{margin-left:auto;opacity:.62}
+.k-ic{display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:var(--tint);color:var(--blue);flex:none}
+.kpi:nth-child(2) .k-ic{background:var(--aqua);color:var(--teal)}
+.kpi:nth-child(3) .k-ic{background:#8567d21c;color:var(--violet)}
+.kpi:nth-child(4) .k-ic{background:var(--warm);color:var(--warning)}
+.kpi strong{display:block;font-size:clamp(20px,1.92vw,32px);font-weight:700;line-height:1.23;letter-spacing:-1px;margin:12px 0 4px;overflow-wrap:anywhere}
+.kpi small,.foot-chart,.experimento small{font-size:12px;color:var(--sub)}
+#olist-app h2{font-size:17px;line-height:1.36;letter-spacing:-.54px;font-weight:670}
+#olist-app h3{font-size:15px;font-weight:680;line-height:1.4;letter-spacing:-.25px;margin:22px 0 10px}
+.cap{margin-bottom:15px;flex-wrap:wrap;align-items:flex-start}
+#olist-app .cap p{font-size:12px;margin-top:3px}
+.seg-o{display:inline-flex;padding:3px;background:var(--wash);border-radius:8px;flex-wrap:wrap;gap:2px}
+#olist-app .seg-o button{padding:6px 10px;font-size:12px;font-weight:560;color:var(--sub);border-radius:6px}
+#olist-app .seg-o button[aria-pressed=true]{color:var(--blue);background:var(--box);box-shadow:0 1px 3px #1937591c}
+#olist-app .seg-o button:hover{color:var(--blue)}
+.plot{min-width:0;width:100%;max-width:100%}
+#olist-app .plot .nsewdrag{cursor:pointer!important}
+.foot-chart{border-top:1px solid var(--line);margin-top:10px;padding-top:12px;flex-wrap:wrap}
+.foot-chart i{display:inline-block;background:var(--blue);width:7px;height:7px;border-radius:50%;margin-right:4px}
+.bars-o{display:grid;gap:11px;margin:10px 0;--bar:var(--blue)}.bars-o.teal{--bar:var(--mint)}.bars-o.amber{--bar:var(--amber)}.bars-o.purple{--bar:var(--violet)}
+#olist-app .bar-o{flex-direction:column;align-items:stretch;font-size:12.5px;gap:6px;padding:3px 0;text-align:left}
+#olist-app .bar-o:hover{color:var(--bar)}
+.btop b{white-space:nowrap;font-weight:630}
+.track-o{display:block;width:100%;background:var(--wash);height:7px;border-radius:4px;overflow:hidden}.track-o i{display:block;height:100%;background:var(--bar);border-radius:4px}
+#olist-app .ln{display:flex;border-bottom:1px solid var(--line);padding:12px 0;justify-content:space-between;font-size:13px;line-height:1.45;width:100%;text-align:left}
+#olist-app .ln:last-child{border:0}
+.ln b{font-weight:630;text-align:right}.ln b svg{margin-left:6px;color:var(--sub)}
+#olist-app button.ln:hover,#olist-app .guia-lista button:hover{color:var(--blue)}
+.insight{padding:13px 17px;gap:12px;border:1px solid #26918d22;background:var(--aqua);color:var(--teal);border-radius:10px;font-size:13px}
+#olist-app .insight button{margin-left:auto;white-space:nowrap;font-weight:630}
+#olist-app .blank{padding:50px 20px;text-align:center}#olist-app .blank .btn-o{margin-top:16px}
+#registros{margin-top:16px;scroll-margin:78px}
+.acoes,.limiar,.experimento{gap:8px;flex-wrap:wrap}.limiar{margin:7px 0 10px;color:var(--sub);font-size:12px;justify-content:space-between}
+#olist-app .limiar label{flex-direction:row;align-items:center;gap:10px}#olist-app .limiar input,#olist-app .limiar select{width:106px;background:var(--wash)}
+#olist-app .busca{border-radius:9px;padding:0 13px;border:1px solid var(--line);color:var(--sub);margin:10px 0 15px}
+#olist-app .busca input{border:0;background:none;width:100%;height:41px;flex:1}#olist-app .busca input:focus{outline:none}
+#olist-app .busca:focus-within{border-color:var(--blue)}
+.scroll-x{max-width:100%;overflow-x:auto;scrollbar-width:thin}
+#olist-app table.t-o{border-collapse:collapse;text-align:right;font:inherit;font-size:12.5px;white-space:nowrap;width:100%;margin:0}
+#olist-app .t-o th,#olist-app .t-o td{padding:12px 10px;text-align:right;line-height:1.4;color:var(--ink);border:0;border-bottom:1px solid var(--line)}
+#olist-app .t-o th{font-size:11.8px;font-weight:600;color:var(--sub);background:var(--wash)}.t-o th svg{opacity:.52}
+#olist-app .t-o td:first-child,#olist-app .t-o th:first-child{text-align:left}
+#olist-app .t-o td:first-child{color:var(--blue);font-weight:570}
+.t-o tbody tr{cursor:pointer}.t-o tbody tr:hover{background:var(--tint)}.t-o td:last-child svg{color:var(--sub)}
+.pagin{padding-top:11px;font-size:12px;color:var(--sub)}
+.tag-o{background:var(--aqua);color:var(--teal);font-size:11.5px;border-radius:5px;padding:4px 8px;font-weight:550}.tag-o.warn{background:var(--warm);color:var(--warning)}.tag-o.neutro{background:var(--wash);color:var(--sub)}
+#rodape{display:flex;justify-content:space-between;margin-top:20px;gap:8px;color:var(--sub);font-size:11.5px;flex-wrap:wrap}
+.stack-o{display:flex;overflow:hidden;height:20px;border-radius:7px;margin:22px 0 10px}.abcA{background:var(--blue)}.abcB{background:var(--mint)}.abcC{background:var(--amber)}
+#mapa-o{height:413px;background:var(--wash);border-radius:9px;z-index:1}.label-geo{color:#0c2b53;font-size:11px;font-weight:670;text-shadow:0 0 3px #fff,0 0 5px #fff;text-align:center;font-family:InterLocal,Arial}
+#mapa-o .leaflet-interactive{cursor:pointer}
+#sim-out{background:var(--aqua);color:var(--teal);border-radius:8px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+#sim-out b{font-size:21px}#sim-out small{font-size:12px}
+#olist-app .modal-top{padding:20px 22px;border-bottom:1px solid var(--line);background:var(--box);position:sticky;top:0;z-index:5}
+#olist-app .modal-top p,.id-all,.item-det small{overflow-wrap:anywhere}
+#janela{color:var(--ink);background:var(--box);padding:0;border-radius:16px;border:1px solid var(--line);width:min(620px,96vw);max-height:89vh;box-shadow:0 20px 100px #101e4140}
+#janela::backdrop,#cortina{background:#061b3985;backdrop-filter:blur(2px)}
+#janela.drawer{margin:0 0 0 auto;max-height:none;height:100dvh;border-radius:16px 0 0 16px}
+body:has(#janela[open]){overflow:hidden}
+.modal-corpo{padding:19px 22px 25px}.modal-corpo h3:first-child{margin-top:0!important}
+#olist-app .modal-corpo p{font-size:13.5px;margin:7px 0 10px}
+.txt-resumo{grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.txt-resumo>div,.item-det{padding:13px;background:var(--wash);border-radius:10px}.txt-resumo small,.item-det small{font-size:11.5px;display:block;color:var(--sub);margin-top:4px}.txt-resumo b{display:block;font-size:17px;margin-top:3px}
+.item-det{margin:9px auto}.item-det .acoes{margin-top:11px}
+.caminho{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:10px 0 14px}.caminho div{border-top:2px solid var(--mint);font-size:11.5px;line-height:1.6;color:var(--sub)}.caminho .none{border-color:var(--line)}.caminho i{display:block;width:10px;height:10px;background:var(--mint);border-radius:50%;margin:-6px 0 8px}.caminho .none i{background:var(--line)}.caminho b{display:block;color:var(--ink)}
+#olist-app .guia-lista button{margin:9px 0;padding:15px 36px 15px 14px;width:100%;position:relative;display:block;text-align:left;background:var(--wash);border-radius:10px}
+.guia-lista button span{font-size:12.5px;color:var(--sub);display:block;margin-top:4px}.guia-lista button svg{position:absolute;right:12px;top:42%}
+#mensagem{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);z-index:1500;background:var(--ink);color:var(--box);padding:12px 18px;font-weight:550;font-size:13px;border-radius:8px;box-shadow:var(--shadow)}
+#cortina{position:fixed;inset:0;z-index:1000}
+@media(min-width:901px){#shell.compact{--rail:76px}.compact #rail .rail-cap,.compact .brand-text,.compact #rail nav span,.compact .side-action span,.compact .db-card div{display:none}.compact .brand-o{padding-left:5px}.compact #rail nav{margin-top:15px}}
+@media(max-width:1190px){#olist-app{--rail:219px}.pair-o.large{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.kpis,.pair-o{gap:11px}#olist-app .panel{padding:15px}#olist-app .kpi{padding:13px 12px}.filterbox{grid-template-columns:repeat(3,minmax(0,1fr))}#olist-app #rail nav button{font-size:12.3px;gap:8px;padding-left:9px}.k-top{font-size:12px;gap:6px}}
+@media(max-width:1010px){.kpis{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){#olist-app{--rail:241px}#miolo{margin:0}#olist-app #rail{transform:translateX(-105%)}#olist-app .mostra #rail{transform:none}#olist-app .mobile-x{display:flex;color:white;margin-left:auto;padding:6px}.pair-o,.pair-o.large{grid-template-columns:minmax(0,1fr)}.kpis{gap:12px}#barra{gap:5px}.btop{font-size:13px}.kpi strong{font-size:23px}}
+@media(max-width:560px){#folha{padding:16px 12px 25px}.crumbs,.vline,.dim{display:none}#barra{height:54px;padding:0 11px;gap:6px}#cabeca{flex-wrap:wrap;gap:7px;margin-bottom:12px}#olist-app #cabeca p{font-size:12px}.filterbox{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.kpis{gap:9px}.k-top>svg{display:none}.k-ic{width:24px;height:24px}.k-top{font-size:11.5px}.kpi strong{font-size:20px}.kpi small{font-size:11px}#olist-app .kpi{padding:12px 10px}.insight,.foot-chart{flex-wrap:wrap}#olist-app .insight span{flex:1;min-width:75%}#olist-app .seg-o button{font-size:11.5px;padding:6px 7px}#janela.drawer{border-radius:0;width:100vw;max-width:100vw}#olist-app .modal-corpo,#olist-app .modal-top{padding:14px}.txt-resumo>div{padding:9px}.txt-resumo b{font-size:13px}.caminho{display:flex;flex-direction:column}.caminho div{display:flex;justify-content:space-between;align-items:center;border-top:0;gap:5px;font-size:12px}.caminho i{margin:0}.caminho span{margin-right:auto}#mapa-o{height:335px}.trail{min-height:43px}.count-o{padding:4px 9px}#olist-app .pagin button{width:42px;height:38px}}
+@media print{@page{size:A4 landscape;margin:10mm}body,#olist-app{background:white!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}#olist-app #rail,#barra,.filterbox,.acoes,.busca,.pagin,.trail button:not(.chip),.plot .modebar,.leaflet-control-container,#mensagem,#janela{display:none!important}#miolo{margin-left:0}#folha{padding:0}#olist-app .panel,#olist-app .kpis,.pair-o{break-inside:avoid}.kpis{grid-template-columns:repeat(4,1fr)}.pair-o.large,.pair-o{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}#olist-app .t-o td,#olist-app .t-o th{font-size:10px;padding:7px 4px}#registros{break-before:page}.scroll-x{overflow:visible}#rodape button{display:none}}
+
+#olist-app button.count-o{font-size:12px;padding:7px 12px;background:var(--aqua);color:var(--teal);font-weight:620}
+#olist-app button.count-o:hover{box-shadow:inset 0 0 0 1px var(--mint)}
+#olist-app .impresso{display:none}
+@media(max-width:640px){#olist-app button.count-o{padding:5px 9px}}
+@media print{#olist-app .impresso{display:block;margin:8px 0 4px;color:var(--sub);font-size:11px}#olist-app .trail .dim,#olist-app .trail svg,#olist-app .count-o svg{display:none}#olist-app .trail{min-height:0;padding:3px 0 12px}#olist-app .trail:has(.dim){padding:0 0 8px}#olist-app .chip{font-size:11px}}
+
+
+/* Movimento reservado à navegação e aos dados que mudam. */
+:root{--mov-curva:cubic-bezier(.21,.78,.23,1);--mov-tempo:230ms}
+.o-anterior{position:fixed;overflow:hidden;pointer-events:none!important;user-select:none;z-index:975;bottom:0;background:var(--bg);contain:strict}
+@media print{.o-anterior{display:none!important}}
+@media screen and (prefers-reduced-motion:no-preference){html:not([data-sem-mov]) #barra{transition:background-color 255ms ease,border-color 255ms ease}}
+#olist-app .mov-opcao{display:flex;justify-content:space-between;align-items:center;flex-direction:row;padding:14px 0 0;margin-top:16px;border-top:1px solid var(--line);color:var(--ink);font-size:13px;cursor:pointer}
+#olist-app .mov-opcao input{appearance:none;width:36px;height:21px;padding:2px;background:var(--sub);border:0;border-radius:14px;flex:none;cursor:pointer}
+#olist-app .mov-opcao input:checked{background:var(--blue)}
+#olist-app .mov-opcao input:before{display:block;content:"";height:17px;width:17px;background:var(--box);border-radius:50%;box-shadow:0 1px 3px #12253933}
+#olist-app .mov-opcao input:checked:before{transform:translateX(15px)}
+#olist-app .mov-opcao input:disabled{opacity:.6;cursor:default}
+#olist-app .mov-opcao small{display:block;font-size:11px;color:var(--sub);font-weight:450}
+#olist-app #rail nav button.ativo,#olist-app .seg-o button[aria-pressed=true]{isolation:isolate;position:relative;background:transparent;box-shadow:none}
+#olist-app #rail nav button.ativo:before,#olist-app .seg-o button[aria-pressed=true]:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;border-radius:inherit;background:#224873;box-shadow:inset 3px 0 0 #5cdcc8}
+#olist-app .seg-o button[aria-pressed=true]:before{background:var(--box);box-shadow:0 1px 3px #1937591c}
+#olist-app .track-o i{transform-origin:left center}
+#olist-app #gt{scroll-margin-top:80px}
+@keyframes olist-foco{from{transform:translate(var(--mov-x,0px),var(--mov-y,0px)) scaleX(var(--mov-s,1))}to{transform:none}}
+@keyframes olist-abrir{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes olist-lateral{from{opacity:.15;transform:translateX(60px)}to{opacity:1;transform:none}}
+@media screen and (prefers-reduced-motion:no-preference){
+ html:not([data-sem-mov]) #olist-app .mov-opcao input:before{transition:transform .2s var(--mov-curva)}
+ html:not([data-sem-mov]) #olist-app .mov-foco:before{animation:olist-foco 315ms var(--mov-curva) both}
+ html:not([data-sem-mov]) #olist-app :is(.kpi,.btn-o,.ico,.chip,.icobox,.count-o,.pagin button,.guia-lista button,.bar-o,.ln,.t-o tbody tr,select,input){
+  transition:background-color .17s ease,color .16s ease,box-shadow .2s ease,border-color .2s ease,translate .2s var(--mov-curva),scale .16s var(--mov-curva)
+ }
+ html:not([data-sem-mov]) #olist-app :is(.k-top>svg,.ln b svg,.guia-lista svg,.chip svg,.count-o svg,.bar-o .btop,.t-o tr td:last-child svg){transition:translate .23s var(--mov-curva),opacity .2s}
+ html:not([data-sem-mov]) #olist-app #rail{transition:width .22s var(--mov-curva),transform .28s var(--mov-curva)}
+ html:not([data-sem-mov]) #miolo{transition:margin-left .22s var(--mov-curva)}
+ html:not([data-sem-mov]) #olist-app :is(.btn-o,.ico,.count-o,.chip,.kpi):enabled:active{scale:.982}
+ html:not([data-sem-mov]) #olist-app #mensagem{transition:opacity .17s ease,translate .22s var(--mov-curva),display .22s allow-discrete}
+ html:not([data-sem-mov]) #olist-app #mensagem[hidden]{opacity:0;translate:0 9px}
+ html:not([data-sem-mov]) #cortina{transition:opacity .2s ease,display .2s allow-discrete}
+ html:not([data-sem-mov]) #cortina[hidden]{opacity:0;pointer-events:none}
+ @starting-style{
+  html:not([data-sem-mov]) #olist-app #mensagem:not([hidden]){opacity:0;translate:0 10px}
+  html:not([data-sem-mov]) #cortina:not([hidden]){opacity:0}
+ }
+ @supports (transition-behavior:allow-discrete) and (overlay:auto){
+  html:not([data-sem-mov]) #janela{
+   --mov-d:170ms;opacity:0;transform:translateY(10px) scale(.986);pointer-events:none;
+   transition:opacity var(--mov-d) ease,transform var(--mov-d) var(--mov-curva),display var(--mov-d) allow-discrete,overlay var(--mov-d) allow-discrete
+  }
+  html:not([data-sem-mov]) #janela.drawer{transform:translateX(min(15vw,88px));--mov-d:205ms}
+  html:not([data-sem-mov]) #janela[open]{--mov-d:275ms;opacity:1;transform:none;pointer-events:auto}
+  html:not([data-sem-mov]) #janela.drawer[open]{--mov-d:335ms}
+  html:not([data-sem-mov]) #janela::backdrop{opacity:0;pointer-events:none;transition:opacity 205ms ease,display 205ms allow-discrete,overlay 205ms allow-discrete}
+  html:not([data-sem-mov]) #janela[open]::backdrop{opacity:1;pointer-events:auto}
+  @starting-style{
+   html:not([data-sem-mov]) #janela[open]{opacity:0;transform:translateY(18px) scale(.978)}
+   html:not([data-sem-mov]) #janela.drawer[open]{opacity:0;transform:translateX(min(27vw,142px))}
+   html:not([data-sem-mov]) #janela[open]::backdrop{opacity:0}
+  }
+ }
+ @supports not ((transition-behavior:allow-discrete) and (overlay:auto)){
+  html:not([data-sem-mov]) #janela[open]{animation:olist-abrir 255ms var(--mov-curva)}
+  html:not([data-sem-mov]) #janela.drawer[open]{animation:olist-lateral .3s var(--mov-curva)}
+ }
+}
+@media screen and (prefers-reduced-motion:no-preference) and (hover:hover){
+ html:not([data-sem-mov]) #olist-app .kpi:hover{translate:0 -2px;box-shadow:0 6px 14px #173a7010}
+ html:not([data-sem-mov]) #olist-app .kpi:hover .k-top>svg{translate:1px -1px;opacity:1}
+ html:not([data-sem-mov]) #olist-app :is(.ln:hover b svg,.guia-lista button:hover svg,.t-o tr:hover td:last-child svg){translate:3px 0}
+ html:not([data-sem-mov]) #olist-app .count-o:hover svg{translate:0 2px}
+}
+html[data-sem-mov] #olist-app *,html[data-sem-mov] #janela::backdrop{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media (prefers-reduced-motion:reduce),print{
+ #olist-app *,#janela::backdrop{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+
+#olist-app #rail nav,#olist-app .seg-o{isolation:isolate}
+#olist-app #rail nav button.ativo,#olist-app .seg-o button[aria-pressed=true]{isolation:auto}

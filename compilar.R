@@ -1,0 +1,7 @@
+source("R/base.R",encoding="UTF-8")
+resultado <- preparar()
+dir.create("cache",showWarnings=FALSE)
+writeBin(resultado$bin,"cache/olist.bin")
+print(resultado$modelos$atraso$auc)
+print(resultado$modelos$nota$auc)
+invisible(gc())

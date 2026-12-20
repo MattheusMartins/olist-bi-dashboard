@@ -1,0 +1,21 @@
+# Sessões, credenciais e instalações locais de R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.Rprofile
+.env
+.env.*
+rsconnect/
+renv/library/
+renv/staging/
+# Bases de trabalho, resultados e arquivos temporários
+cache/
+dados/*.csv
+*.rds
+*.log
+*.xlsx
+*.zip
+.DS_Store
+Thumbs.db

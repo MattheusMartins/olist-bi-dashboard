@@ -1,0 +1,11 @@
+* text=auto
+*.R text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.gz binary
+*.woff2 binary
+docs/index.html -text linguist-generated=true
+www/lib/** linguist-vendored=true
+www/recursos.js linguist-generated=true
